@@ -1,0 +1,165 @@
+
+body {
+    min-height: 100vh;
+    height: fit-content;
+    font-family: "Segoe UI", sans-serif;
+    margin: 0;
+    line-height: 1.6;
+    color: rgb(229, 179, 202);
+    background-image: linear-gradient(rgb(179, 44, 109), rgb(238, 204, 227));
+}
+
+header {
+    background: #6e063c;
+    color: #f3c8dc;
+    padding: 20px;
+    text-align: center;
+    box-shadow: 0 6px 28px rgb(239, 174, 199);
+}
+
+header h1 {
+    margin: 0;
+    font-size: 28px;
+}
+
+nav ul {
+    list-style: none;
+    padding: 0;
+    margin: 10px 0 0;
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+}
+
+nav a {
+    color: #f4e1ea;
+    text-decoration: none;
+    font-weight: bold;
+
+}
+
+nav a:hover {
+    text-decoration: underline;
+    color: #d392af;
+}
+
+main {
+    display: flex;
+    justify-content: center;
+    padding: 40px;
+
+}
+
+.tabela-conteiner {
+    width: 90%;
+    max-width: 1000px;
+    background: #8d0b47;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 8px 15px rgb(105, 0, 49);
+    padding: 20px;
+    transition: transform 0.3 ease;
+}
+
+.tabela-conteiner h2 {
+    margin-bottom: 20px;
+    text-align: center;
+    color: #fce3f0;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+
+}
+
+thead {
+    background: #5f0831;
+    color: #f4e1ea;
+}
+
+thead {
+    padding: 20px;
+    text-align: left;
+    font-size: 16px;
+}
+
+td img {
+    width: 100px;
+    height: auto;
+    border-radius: 8px;
+    
+
+}
+
+tbody tr:nth-child(1) {
+    background-color: #7a0d40;
+}
+
+tbody tr:nth-child(2) {
+    background-color: #96124f;
+}
+
+tbody tr:nth-child(3) {
+    background-color: #7a0d40;
+}
+
+tbody tr:nth-child(4) {
+    background-color: #96124f;
+}
+
+tbody tr:nth-child(5) {
+    background-color: #7a0d40;
+}
+
+tbody td {
+    padding: 12px 14px;
+    font-size: 15px;
+}
+
+tbody td a {
+    color: #440322;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+tbody td a:hover{
+    color:rgb(239, 196, 221);
+    text-decoration: underline;
+}
+
+tbody tr{
+    transition: background 0.3s, transform 0.2s;
+}
+
+tbody tr:hover{
+    transform: scale(1.01);
+    filter: brightness(0.95);
+}
+
+.preco{
+    color: #f3c8dc;
+    font-weight: bold;
+}
+
+.estoque{
+    font-weight: bold;
+
+}
+
+.estoque.baixo{
+    color: #450021;
+}
+
+.estoque.alto{
+    color: #ffdae4;
+}
+
+footer{
+    background-color: #75003e;
+    color: #f4e1ea;
+    text-align: center;
+    padding: 20px;
+    font-size: 14px;
+    margin-top: 70px;
+}

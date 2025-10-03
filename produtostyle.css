@@ -1,0 +1,83 @@
+body {
+    min-height: 100vh;
+    height: fit-content;
+    font-family: "Segoe UI", sans-serif;
+    margin: 0;
+    line-height: 1.6;
+    background-image: linear-gradient(rgb(235, 178, 205), rgb(255, 233, 248));
+}
+
+header {
+    background: #6e063c;
+    color: #f3c8dc;
+    padding: 5px;
+    text-align: center;
+    box-shadow: 0 6px 28px rgb(114, 16, 54);
+    margin: 15px;
+    border-radius: 20px;
+}
+
+header h1 {
+    margin: 0;
+    font-size: 28px;
+}
+
+.conteiner{
+    max-width: 800px;
+    margin: 0 auto;
+}
+
+section{
+    padding: 2rem;
+    margin: 2rem;
+    background: #6e063c;
+    border-radius: 8px;
+    box-shadow: 0 10px 20px rgb(68, 1, 45);
+}
+
+img{
+    height: 350px;
+}
+
+.cartao{
+    border-radius: 10px;
+    padding: 25px;
+    margin: 20px;;
+    display: inline-block;
+    vertical-align: top;
+    width: 575px;
+    height: 400px;
+    background-color: rgba(255, 214, 241, 0.659);
+    box-shadow: 0 4px 8px rgb(88, 7, 65);
+    transition: transform 0,3s ease, box-shadow 0,3s ease;
+    color: #3e011f;
+
+}
+.btn{
+    justify-content: right;
+    margin-left: 50%;
+
+}
+
+button{
+    background-color: #6e063c;
+    color: rgb(255, 235, 250);
+    width: 635px;
+    height: 95px;
+    border-radius: 20px;
+    font-size: 20px;
+    box-shadow: 0 10px 20px rgb(68, 1, 45);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.cartao h1{
+    color: rgb(62, 0, 48);
+}
+
+button:hover{
+    transform: scale(1.03);
+    box-shadow: 0 8px 16px rgb(255, 255, 255);
+    cursor: pointer;
+    color: #3e011f;
+}
+
